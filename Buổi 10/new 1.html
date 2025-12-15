@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do List - Võ Duy Bình</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>📝 Công việc của Bình</h2>
+
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="Nhập công việc..." />
+            <button onclick="addTask()">Thêm</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <button class="clear-btn" onclick="clearAll()">🗑 Xóa tất cả</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

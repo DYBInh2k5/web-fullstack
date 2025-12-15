@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký tài khoản</title>
+  <link rel="stylesheet" href="buoi7.css">
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Form Đăng ký</h2>
+
+    <form onsubmit="return kiemTraForm()">
+      <label for="ten">Họ và tên:</label>
+      <input type="text" id="ten" placeholder="Nhập tên của bạn">
+
+      <label for="email">Email:</label>
+      <input type="text" id="email" placeholder="vd: binh@gmail.com">
+
+      <label for="matkhau">Mật khẩu:</label>
+      <input type="password" id="matkhau" placeholder="Nhập mật khẩu">
+
+      <label for="xacnhan">Xác nhận mật khẩu:</label>
+      <input type="password" id="xacnhan" placeholder="Nhập lại mật khẩu">
+
+      <button type="submit">Đăng ký</button>
+    </form>
+
+    <p id="thongbao"></p>
+  </div>
+
+  <script src="buoi7.js"></script>
+</body>
+</html>

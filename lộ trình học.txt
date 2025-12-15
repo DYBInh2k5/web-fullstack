@@ -1,0 +1,11 @@
+LỘ TRÌNH CÒN LẠI CỦA BẠN TRONG WEB FULLSTACK
+Giai đoạn	Công nghệ / Chủ đề	Mục tiêu cuối cùng
+✅ ĐÃ HỌC	HTML, CSS, JS cơ bản & DOM	Làm web tĩnh + tương tác
+🔥 SẮP HỌC	JavaScript Nâng Cao (ES6, OOP, Promise, Async, API)	Lập trình JS chuẩn
+⚙️ Tiếp theo	Fetch API & JSON – Kết nối dữ liệu từ internet	Hiển thị dữ liệu thật như thời tiết, truyện, phim
+⚛️ Chuyên sâu Frontend	React.js hoặc Vue.js	Làm web giống Facebook / Shopee
+🎨 UI Framework	Tailwind CSS / Bootstrap	Làm giao diện đẹp nhanh
+🗃 Backend	Node.js + Express	Tự xây dựng API / Server
+🗄 Cơ sở dữ liệu	MySQL / MongoDB	Lưu trữ dữ liệu vĩnh viễn
+🔐 Auth	JWT / Session / Login System	Học làm hệ thống đăng nhập
+🚀 Full Project	Web bán hàng / Blog / Chat Realtime	Hoàn thiện CV xin việc
